@@ -3,6 +3,8 @@
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Storage;
 
+
+//////////////////////////////////////////////////////s//////////////////////////////////
 // When the built React app is copied into public/ (single-domain hosting, e.g. Hostinger),
 // serve it for every page. Otherwise show Laravel's welcome page.
 $spa = function () {
